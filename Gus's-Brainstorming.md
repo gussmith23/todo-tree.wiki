@@ -1,5 +1,5 @@
 Inspirations:
-* [TreeSheets](https://github.com/aardappel/TreeSheets)
+* [TreeSheets.](https://github.com/aardappel/TreeSheets) I use TreeSheets for my note-taking/mind-mapping, and have found that its layout is perfect for how I actually think.
 
 My goals in developing todo-tree are twofold:
 1. __To replace my daily-driver todo list app (Wunderlist).__ This is key. Whatever we make here, I want it to be _good_; I don't need it to serve the entire world's needs, but I need it to serve my needs as well as Wunderlist does now, while also being just as reliable.
