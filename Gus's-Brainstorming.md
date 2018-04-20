@@ -12,11 +12,16 @@ If todo-tree is going to replace my daily-driver todo list, it will need to meet
 * Supports repeating tasks.
 * Has a method of delivering timely notifications.
 * Can integrate with Google Calendar.
+** I would eventually like to have this implement its own calendar if possible
 * Supports multiple task lists.
 * Supports subtasks.
 * Supports attached notes.
+** Does this also include just a general notes taking functionality?
 
 Here are the possible ways we might achieve these requirements.
 1. For right now this implies
   * Runs on a "cloud" (i.e. a VPS)
+  ** Should we use an existing http server? We could use CGI or some Haskell server.
+  *** We could also write our own, I don't know how feasible this is though.
   * Has a webapp
+  ** How should this be handled?
